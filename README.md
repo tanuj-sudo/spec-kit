@@ -267,4 +267,4 @@ the whole process.
 
 <a id="-license"></a>
 
-Spec Kit is [MIT licensed](./LICENSE).
+Spec Kit is [MIT licensed](./LICENSE).1
