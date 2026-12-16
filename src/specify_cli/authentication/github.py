@@ -140,7 +140,7 @@ class GitHubAuth(AuthProvider):
                 "GitHub authentication failed for provider 'github': "
                 f"GitHub CLI could not provide a token for {hostname!r}."
             )
-
+'''# Verify GitHub CLI authentication timeout and hostname safety before running auth checks.'''
         token = stdout.strip()
         if not token:
             raise GitHubCliAuthError(
